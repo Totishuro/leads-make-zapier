@@ -1,0 +1,14 @@
+{
+  "name": "leads-make-zapier",
+  "version": "0.1.0",
+  "description": "O mesmo fluxo de leads montado no Make e no Zapier, com a regra de negócio testada e uma calculadora de custo.",
+  "license": "MIT",
+  "author": "Leonardo Alves",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test testes/*.test.js",
+    "simular": "node simulador.js dados/leads-exemplo.csv",
+    "custo": "node custo/calcular.js",
+    "build": "node zapier/build.js"
+  }
+}
